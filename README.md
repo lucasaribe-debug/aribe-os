@@ -25,7 +25,7 @@ Depois disso, o próprio Aribé OS avisa quando há versão nova e pergunta se v
 - **Navegabé:** navegador de internet
 - **Limpabé:** limpa o disco
 - **Agendabé:** calendário com lembretes
-- **Mapabé:** endereços, rotas e distâncias
+- **Mapabé:** endereços, deslocamentos com vários destinos e distâncias entre cidades do mundo todo
 - **Baixabé:** assiste e baixa do YouTube
 - **Climabé:** tempo agora e previsão
 
