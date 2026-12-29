@@ -19,7 +19,7 @@ Depois disso, o próprio Aribé OS avisa quando há versão nova e pergunta se v
 ## Os programas
 
 - **Calcbé:** calculadora
-- **Edibé:** editor de texto com formatação, que abre e salva DOCX, RTF e TXT
+- **Edibé:** editor de texto com formatação, que abre e salva DOCX, RTF e TXT, imprime e formata nas normas da ABNT
 - **Audiobé:** grava e edita áudio, com 38 efeitos e mixagem
 - **Telabé:** grava a tela e corta trechos
 - **Navegabé:** navegador de internet
